@@ -13,7 +13,7 @@
   },
   "accounting": {
     "repository": "devacc-api",
-    "commit": "51308fec820b01f6b63062cfdd66d2f0a4da94d6",
+    "commit": "ae48bc283b61caec9b1484885224f85b7fa118dd",
     "prefix": "sdk",
     "version": "0.1.5"
   },
