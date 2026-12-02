@@ -3,40 +3,40 @@
   "sources": {
     "auth": {
       "repository": "d0-auth",
-      "commit": "c1d10ae11f7c9e5bcc6fd949ac844d6e733b23c2",
+      "commit": "81bce12934816e22637c39d52f4154517df1e89b",
       "prefix": "packages/machine",
-      "version": "0.1.2"
+      "version": "0.1.3"
     },
     "platform": {
       "repository": "d0-api",
       "commit": "e0b2d1dd3805ec0867edd501b24abd2e9e18930d",
       "prefix": "sdk",
-      "version": "0.1.2"
+      "version": "0.1.3"
     },
     "accounting": {
       "repository": "devacc-api",
-      "commit": "51308fec820b01f6b63062cfdd66d2f0a4da94d6",
+      "commit": "17db0decdfa562640e67242893ed43c1a0328b69",
       "prefix": "sdk",
-      "version": "0.1.4"
+      "version": "0.1.5"
     },
     "einvoice": {
       "repository": "devacc-einvoice-platform",
       "commit": "f462af479a5d5c8cb92ac0301634fa37a37c6c0f",
       "prefix": "sdk",
-      "version": "0.1.2"
+      "version": "0.1.3"
     },
     "eric": {
       "repository": "devacc-eric-svc",
       "commit": "aa35bc5201bcf3db08e202122d87c0040bcdab62",
       "prefix": "sdk",
-      "version": "0.1.4"
+      "version": "0.1.5"
     }
   },
   "files": {
     "accounting/CONTRACT.md": {
       "sourcePath": "sdk/CONTRACT.md",
-      "sourceSha256": "a575cdf3c0aae49b7c9a77f2321ca6f7b2dbeb6113039148ba183ac78bb198ec",
-      "sha256": "a575cdf3c0aae49b7c9a77f2321ca6f7b2dbeb6113039148ba183ac78bb198ec",
+      "sourceSha256": "0d3547c068bdd317967e3e173396f59641fc28bcdc321cb92a66ab7dfa569526",
+      "sha256": "0d3547c068bdd317967e3e173396f59641fc28bcdc321cb92a66ab7dfa569526",
       "transformed": false
     },
     "accounting/contracts/production/public-openapi.json": {
@@ -89,8 +89,8 @@
     },
     "accounting/go/go.mod": {
       "sourcePath": "sdk/go/go.mod",
-      "sourceSha256": "f213f1bead5478447bad201a5b2cb7782e0d744abac7bf5bb121be2f7f8f4a96",
-      "sha256": "cec87279281553ebd0de21843d90cc139df28002d77b8b9768556900d1c17450",
+      "sourceSha256": "bd811e26656e88202ef092f4315f205a34f9222164649118cb9bada9ca9afea4",
+      "sha256": "4b7e9d27623b96312a372b53b17d208a33ac1d724f97a9257ad3a19a6d355d7e",
       "transformed": true
     },
     "accounting/go/go.sum": {
@@ -131,8 +131,8 @@
     },
     "accounting/python/pyproject.toml": {
       "sourcePath": "sdk/python/pyproject.toml",
-      "sourceSha256": "f12ac95c3651c62933c32fd4be7dfdc45c68ce1c8d5b4e4d4d8c5d024b8713b4",
-      "sha256": "30bd07caf4e7d2357d46fb2305f6a7a7ccce135b554746c67438220805b5ed4b",
+      "sourceSha256": "9b1b555d53cbf18eabeda2dd2dde67c785275aab1c101f1b0c24bfac4ad1de01",
+      "sha256": "4c7ecf96aa07d10ab66530602380d363f15fb101e55748ee5e9ccbb277ef9e76",
       "transformed": true
     },
     "accounting/python/src/d0_accounting/__init__.py": {
@@ -186,7 +186,7 @@
     "accounting/typescript/package.json": {
       "sourcePath": "sdk/typescript/package.json",
       "sourceSha256": "201f05570c374d377bae4139f32ca8cea6dac30cb3b93ef94479cf0845e75ae1",
-      "sha256": "bc5794c35e8e91df624d6f3d6e6aeafef8c06eba2ea6a9c7d862533590bf0e51",
+      "sha256": "1edd634d4c940ee8eb64c650768e6896844a6800959d9bfb539267d3097736b2",
       "transformed": true
     },
     "accounting/typescript/src/generated.ts": {
@@ -284,14 +284,14 @@
     },
     "auth/python/README.md": {
       "sourcePath": "packages/machine/python/README.md",
-      "sourceSha256": "1a701e71daf5ae085d6f8ae8ade07aba89dd9d8fbb1ca786fc6ae41269587d4b",
-      "sha256": "1a701e71daf5ae085d6f8ae8ade07aba89dd9d8fbb1ca786fc6ae41269587d4b",
+      "sourceSha256": "b9bc2440fba289ab7525a6655f78dd6c0a2ad434fb340eb3cf1da157cb2b5ff8",
+      "sha256": "b9bc2440fba289ab7525a6655f78dd6c0a2ad434fb340eb3cf1da157cb2b5ff8",
       "transformed": false
     },
     "auth/python/pyproject.toml": {
       "sourcePath": "packages/machine/python/pyproject.toml",
-      "sourceSha256": "60c48d56d6c4f104f5b65533ab9a987c5676548c5e2456549bcc22286be1e1c3",
-      "sha256": "485827ecddb9df99b7b03940b140d3e0cc87dbdf6a16a23745732dfcbb333190",
+      "sourceSha256": "beec0a80e9a2b503c92f1764ade1f6eb57f17a8861324812cd6de0574b64529b",
+      "sha256": "e2caed92d0bf952ca975570ddec12680ec9cebb9269e6c79c18757be75b386ff",
       "transformed": true
     },
     "auth/python/src/d0_auth_machine/__init__.py": {
@@ -321,7 +321,7 @@
     "auth/typescript/package.json": {
       "sourcePath": "packages/machine/typescript/package.json",
       "sourceSha256": "4d0f0e932db38b66d588fadb606082b64a1606f0904aef4cc8eec99ec7d5ea69",
-      "sha256": "829d83aa42fc897c45a1bc9ad7ae61f75ade963a256782e02f1695616d1800bb",
+      "sha256": "91a49e3792fc84699b4bc790e934cafd2a0a803844418a5fac11e1c0c3e02a78",
       "transformed": true
     },
     "auth/typescript/src/index.test.ts": {
@@ -402,7 +402,7 @@
     "einvoice/go/go.mod": {
       "sourcePath": "sdk/go/go.mod",
       "sourceSha256": "637d286a4b93e070e24f8160e283e152ffa89c1c6a930615670f54dd320f887a",
-      "sha256": "32bcfc79ace66e368da51df87856fc712f27aceaf42b16c48798f15718c8d8cb",
+      "sha256": "3a4340393d8e03bf9ace0fc11e1e31af713214cb2dff346ad2239f3d6288eb15",
       "transformed": true
     },
     "einvoice/go/go.sum": {
@@ -426,7 +426,7 @@
     "einvoice/python/pyproject.toml": {
       "sourcePath": "sdk/python/pyproject.toml",
       "sourceSha256": "05fc940ed2b20564f187220642a18073a061522b2c948e18f1a9536fda848b47",
-      "sha256": "c571caa67c301a3fff1cf92a49e5df105afb0c719a54b2840dd8086dfd233ef8",
+      "sha256": "f38b4d85e03dee63d6442b9f6c0ece3c30b7487bce1ae4eddc29aebbef39f8d1",
       "transformed": true
     },
     "einvoice/python/src/d0_einvoice/__init__.py": {
@@ -462,7 +462,7 @@
     "einvoice/typescript/package.json": {
       "sourcePath": "sdk/typescript/package.json",
       "sourceSha256": "cd14bf3114cd1c81b1b598fd12d41d36e56c1919de6f8f20a05848b1c160f23f",
-      "sha256": "c2aa8e0a44e29ac9a8d2743a72e9420e1b3f54798ceb2413ef3a186b721c955a",
+      "sha256": "2783d9b6c28ff70077a241c7ff035efc6a7aa5140df84e49f4ca26d6aadff534",
       "transformed": true
     },
     "einvoice/typescript/src/index.test.ts": {
@@ -561,7 +561,7 @@
     "eric/go/go.mod": {
       "sourcePath": "sdk/go/go.mod",
       "sourceSha256": "976c3e4a078d6526f48c71535050ce94856dd8271ec8a96e0c6a6ddc860d3075",
-      "sha256": "625f3c935381142e0edee00f906f5dc9ce45bef79faeb1bb9c8bc71538d4c9ba",
+      "sha256": "8d7067459cad2af591800bbfa9b7b41ba6236b96c6385605735c0081f52985c2",
       "transformed": true
     },
     "eric/go/go.sum": {
@@ -609,7 +609,7 @@
     "eric/python/pyproject.toml": {
       "sourcePath": "sdk/python/pyproject.toml",
       "sourceSha256": "ae582b4b2e919b697f02a42a258ed8b42bf647cbaad8f899b3784e6ea3920455",
-      "sha256": "91813ccda868816f85e009726f761ae9cd23964e7dfed51ebfe48f6c2e5cf47e",
+      "sha256": "6639356bac11dfa5e5f74b86fd847e871cc06ac9340ce8032c46230f54044d73",
       "transformed": true
     },
     "eric/python/src/d0_eric/__init__.py": {
@@ -663,7 +663,7 @@
     "eric/typescript/package.json": {
       "sourcePath": "sdk/typescript/package.json",
       "sourceSha256": "6d131d90a0b07b56d5f3b1f9e2988c0a3dff526340d0402b597474a25c997f49",
-      "sha256": "0816635bd71d04e126041b58121987a934966b3f03ab63f760fff5a5c5fe06f4",
+      "sha256": "1f6e8bca0860cae9b35e35654f799fe1c5a2a774e31600e290d4ff976ef3e2fa",
       "transformed": true
     },
     "eric/typescript/src/generated.ts": {
@@ -762,7 +762,7 @@
     "platform/go/go.mod": {
       "sourcePath": "sdk/go/go.mod",
       "sourceSha256": "99daa4a34ea1c88b7754d61fb961018d4194dfc3176cfd33cda6a7f60380fd68",
-      "sha256": "3296e9f291fcede669051fe056fc3d112c83898a152e3c7e3fc61a1c07824cb7",
+      "sha256": "dafc512e060b2ae62dbb6b1d892be363a2ace581aa831e3f7f900b25dbc55985",
       "transformed": true
     },
     "platform/go/go.sum": {
@@ -804,7 +804,7 @@
     "platform/python/pyproject.toml": {
       "sourcePath": "sdk/python/pyproject.toml",
       "sourceSha256": "7c0926efa0bbf929b3982a01880af3b75ba39c83ab2a4e417f2fead807432498",
-      "sha256": "44e455230826add4d14c9a95f75d7bc80524625e0a9b3df075d2287cde56597b",
+      "sha256": "9ab3a9b6e92f3e637ae343e5c3c04d2dd99b8ada5c009fc4427bc047b1dc7d07",
       "transformed": true
     },
     "platform/python/src/d0_platform/__init__.py": {
@@ -870,7 +870,7 @@
     "platform/typescript/package.json": {
       "sourcePath": "sdk/typescript/package.json",
       "sourceSha256": "7770004918a4746a6e2096a788b69336e1e1c69107e96efd082848645bc90944",
-      "sha256": "35430dcc3b2f4720d9c525a1420b670664dafae0d94808447c887c838d5fba47",
+      "sha256": "4f707abcc76b6a6c5c7081bb914c8a1306d1b9e34d0d630fe86892a4b83fef33",
       "transformed": true
     },
     "platform/typescript/src/generated.ts": {
