@@ -89,5 +89,5 @@ Interpreter pins were verified against the official
 [Python 3.15.2 security release](https://www.python.org/downloads/release/python-3152/)
 and [Python 3.14.10 security release](https://www.python.org/downloads/release/python-31410/),
 [joserfc 1.7.7 changelog](https://jose.authlib.org/en/changelog/),
-[cryptography 50.0.2 documentation](https://cryptography.io/en/50.0.2/), and
+[cryptography 51.0.0 documentation](https://cryptography.io/en/51.0.0/), and
 [Hatchling release history](https://pypi.org/project/hatchling/).
