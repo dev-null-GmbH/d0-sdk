@@ -3,7 +3,7 @@
   "sources": {
     "auth": {
       "repository": "d0-auth",
-      "commit": "5b9177840d1b0ba5b529e4c71cca41d62214a97e",
+      "commit": "81bce12934816e22637c39d52f4154517df1e89b",
       "prefix": "packages/machine",
       "version": "0.1.3"
     },
@@ -15,7 +15,7 @@
     },
     "accounting": {
       "repository": "devacc-api",
-      "commit": "ae48bc283b61caec9b1484885224f85b7fa118dd",
+      "commit": "17db0decdfa562640e67242893ed43c1a0328b69",
       "prefix": "sdk",
       "version": "0.1.5"
     },
@@ -35,8 +35,8 @@
   "files": {
     "accounting/CONTRACT.md": {
       "sourcePath": "sdk/CONTRACT.md",
-      "sourceSha256": "14577184a68f66be16b54ae192d55a898481966e5521f87a5c2129dc74cdacd4",
-      "sha256": "14577184a68f66be16b54ae192d55a898481966e5521f87a5c2129dc74cdacd4",
+      "sourceSha256": "0d3547c068bdd317967e3e173396f59641fc28bcdc321cb92a66ab7dfa569526",
+      "sha256": "0d3547c068bdd317967e3e173396f59641fc28bcdc321cb92a66ab7dfa569526",
       "transformed": false
     },
     "accounting/contracts/production/public-openapi.json": {
@@ -89,7 +89,7 @@
     },
     "accounting/go/go.mod": {
       "sourcePath": "sdk/go/go.mod",
-      "sourceSha256": "f26e52358bf6a67bc03b704b223993d3b80738b5ca88c137783337b4f2dc70c8",
+      "sourceSha256": "bd811e26656e88202ef092f4315f205a34f9222164649118cb9bada9ca9afea4",
       "sha256": "4b7e9d27623b96312a372b53b17d208a33ac1d724f97a9257ad3a19a6d355d7e",
       "transformed": true
     },
