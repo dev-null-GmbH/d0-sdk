@@ -91,7 +91,7 @@ The package directories above contain the language-specific API examples.
 
 ## Qualification and provenance
 
-Use Go 1.27.4, Node.js 26.13.1, npm 12.2.3, Python 3.14.10 and uv 0.13.10. The combined Python development workspace pins Ruff 0.17.6 and mypy 2.4.1 to reconcile imported product checks. The published packages keep their own exact dependencies.
+Use Go 1.27.4, Node.js 26.14.0, npm 12.2.3, Python 3.14.10 and uv 0.13.12. The combined Python development workspace pins Ruff 0.17.6 and mypy 2.4.1 to reconcile imported product checks. The published packages keep their own exact dependencies.
 
 ```sh
 tools/check.sh
