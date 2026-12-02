@@ -70,6 +70,12 @@ Medium advisory [GHSA-9pg5-8c7x-5hfx](https://github.com/advisories/GHSA-9pg5-8c
 The original artifacts remain immutable. A new distribution requires the
 reviewed release procedure and successful clean installs of its own bytes.
 
+## Verified 2 December patch release
+
+The [2 December release](https://github.com/dev-null-GmbH/d0-sdk/releases/tag/sdk-2026-12-02) contains Auth, Platform and EInvoice 0.1.3 and Accounting and ERiC 0.1.5. The shared Python transport uses cryptography 51.0.0.
+
+[Main qualification run 46942461798](https://github.com/dev-null-GmbH/d0-sdk/actions/runs/46942461798) produced artifact `15638953648` at commit `3d57956b3fad7ffa0b73a9d4024ba5c453b0779b`. The anonymous download matched all 441,104 bytes of the original ZIP and its SHA-256 `4fb770923ea1cace20cb105d621adb46987d67d3c33df51120c387275b83fabe`. All 35 archive checksums, five public Go modules and twelve installed consumer examples passed verification.
+
 ## Verified 27 November patch release
 
 The [27 November release](https://github.com/dev-null-GmbH/d0-sdk/releases/tag/sdk-2026-11-27)
